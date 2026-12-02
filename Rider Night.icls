@@ -1,0 +1,264 @@
+<scheme name="Rider Night" version="142" parent_scheme="Rider Dark">
+  <metaInfo>
+    <property name="created">2020-05-17T00:08:33</property>
+    <property name="ide">Rider</property>
+    <property name="ideVersion">2020.1.2.0.0</property>
+  </metaInfo>
+  <colors>
+    <option name="CARET_ROW_COLOR" value="291b29" />
+    <option name="CONSOLE_BACKGROUND_KEY" value="80808" />
+    <option name="DIFF_SEPARATORS_BACKGROUND" value="212324" />
+    <option name="DOCUMENTATION_COLOR" value="1D1D1E" />
+    <option name="DOC_COMMENT_GUIDE" value="2F4532" />
+    <option name="ERROR_HINT" value="3C1C1A" />
+    <option name="FILESTATUS_ADDED" value="c3e88d" />
+    <option name="FILESTATUS_COPIED" value="c3e88d" />
+    <option name="FILESTATUS_DELETED" value="808080" />
+    <option name="FILESTATUS_HIJACKED" value="ffcb6b" />
+    <option name="FILESTATUS_IDEA_FILESTATUS_DELETED_FROM_FILE_SYSTEM" value="808080" />
+    <option name="FILESTATUS_IDEA_FILESTATUS_IGNORED" value="ab7967" />
+    <option name="FILESTATUS_IDEA_FILESTATUS_MERGED_WITH_BOTH_CONFLICTS" value="fc9867" />
+    <option name="FILESTATUS_IDEA_FILESTATUS_MERGED_WITH_CONFLICTS" value="fc9867" />
+    <option name="FILESTATUS_IDEA_FILESTATUS_MERGED_WITH_PROPERTY_CONFLICTS" value="fc9867" />
+    <option name="FILESTATUS_IDEA_SVN_FILESTATUS_EXTERNAL" value="72a038" />
+    <option name="FILESTATUS_IDEA_SVN_FILESTATUS_OBSTRUCTED" value="727238" />
+    <option name="FILESTATUS_IDEA_SVN_REPLACED" value="629755" />
+    <option name="FILESTATUS_IGNORE.PROJECT_VIEW.IGNORED" value="ab7967" />
+    <option name="FILESTATUS_MERGED" value="c792ea" />
+    <option name="FILESTATUS_MODIFIED" value="80cbc4" />
+    <option name="FILESTATUS_NOT_CHANGED_IMMEDIATE" value="80cbc4" />
+    <option name="FILESTATUS_NOT_CHANGED_RECURSIVE" value="80cbc4" />
+    <option name="FILESTATUS_OBSOLETE" value="ffcb6b" />
+    <option name="FILESTATUS_RENAMED" value="" />
+    <option name="FILESTATUS_SUPPRESSED" value="616161" />
+    <option name="FILESTATUS_SWITCHED" value="c792ea" />
+    <option name="FILESTATUS_UNKNOWN" value="f77669" />
+    <option name="FILESTATUS_addedOutside" value="c3e88d" />
+    <option name="FILESTATUS_changelistConflict" value="" />
+    <option name="FILESTATUS_modifiedOutside" value="82aaff" />
+    <option name="FOLDED_TEXT_BORDER_COLOR" value="212324" />
+    <option name="GUTTER_BACKGROUND" value="110b11" />
+    <option name="HINT_BORDER" value="313236" />
+    <option name="INDENT_GUIDE" value="292B2D" />
+    <option name="INFORMATION_HINT" value="212324" />
+    <option name="INLINE_REFACTORING_SETTINGS_DEFAULT" value="313236" />
+    <option name="INLINE_REFACTORING_SETTINGS_FOCUSED" value="313236" />
+    <option name="INLINE_REFACTORING_SETTINGS_HOVERED" value="313236" />
+    <option name="LINE_NUMBERS_COLOR" value="434850" />
+    <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="97989E" />
+    <option name="LOOKUP_COLOR" value="1D1D1E" />
+    <option name="MATCHED_BRACES_INDENT_GUIDE_COLOR" value="46494D" />
+    <option name="METHOD_SEPARATORS_COLOR" value="3B3D40" />
+    <option name="NOTIFICATION_BACKGROUND" value="192848" />
+    <option name="PROMOTION_PANE" value="192848" />
+    <option name="QUESTION_HINT" value="192848" />
+    <option name="RECENT_LOCATIONS_SELECTION" value="212324" />
+    <option name="RIGHT_MARGIN_COLOR" value="292B2D" />
+    <option name="SELECTED_INDENT_GUIDE" value="46494D" />
+    <option name="SELECTION_BACKGROUND" value="84a7f" />
+    <option name="ScrollBar.Mac.hoverThumbColor" value="F1F0ED4D" />
+    <option name="ScrollBar.Mac.thumbColor" value="F1F0ED26" />
+    <option name="ScrollBar.hoverThumbColor" value="53565c71" />
+    <option name="ScrollBar.thumbColor" value="53565c53" />
+    <option name="VISUAL_INDENT_GUIDE" value="212324" />
+    <option name="WHITESPACES" value="676A6F" />
+  </colors>
+  <attributes>
+    <option name="BREADCRUMBS_CURRENT">
+      <value>
+        <option name="FOREGROUND" value="D2D3D6" />
+        <option name="BACKGROUND" value="212324" />
+      </value>
+    </option>
+    <option name="BREADCRUMBS_HOVERED">
+      <value>
+        <option name="FOREGROUND" value="D2D3D6" />
+        <option name="BACKGROUND" value="212324" />
+      </value>
+    </option>
+    <option name="CODE_LENS_BORDER_COLOR">
+      <value>
+        <option name="EFFECT_COLOR" value="3B3D40" />
+      </value>
+    </option>
+    <option name="CONSOLE_NORMAL_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="d1d1d1" />
+      </value>
+    </option>
+    <option name="CONSOLE_RANGE_TO_EXECUTE">
+      <value>
+        <option name="EFFECT_COLOR" value="30723A" />
+      </value>
+    </option>
+    <option name="CSV_COLUMN_HIGHLIGHT_ATTRIBUTE_1">
+      <value>
+        <option name="FOREGROUND" value="b9c721" />
+      </value>
+    </option>
+    <option name="CSV_COLUMN_HIGHLIGHT_ATTRIBUTE_10">
+      <value>
+        <option name="FOREGROUND" value="82c786" />
+      </value>
+    </option>
+    <option name="CSV_COLUMN_HIGHLIGHT_ATTRIBUTE_2">
+      <value>
+        <option name="FOREGROUND" value="3fc73a" />
+      </value>
+    </option>
+    <option name="CSV_COLUMN_HIGHLIGHT_ATTRIBUTE_3">
+      <value>
+        <option name="FOREGROUND" value="c77417" />
+      </value>
+    </option>
+    <option name="CSV_COLUMN_HIGHLIGHT_ATTRIBUTE_4">
+      <value>
+        <option name="FOREGROUND" value="c71e23" />
+      </value>
+    </option>
+    <option name="CSV_COLUMN_HIGHLIGHT_ATTRIBUTE_5">
+      <value>
+        <option name="FOREGROUND" value="c72d72" />
+      </value>
+    </option>
+    <option name="CSV_COLUMN_HIGHLIGHT_ATTRIBUTE_6">
+      <value>
+        <option name="FOREGROUND" value="7734c7" />
+      </value>
+    </option>
+    <option name="CSV_COLUMN_HIGHLIGHT_ATTRIBUTE_7">
+      <value>
+        <option name="FOREGROUND" value="372cc7" />
+      </value>
+    </option>
+    <option name="CSV_COLUMN_HIGHLIGHT_ATTRIBUTE_8">
+      <value>
+        <option name="FOREGROUND" value="3a93c7" />
+      </value>
+    </option>
+    <option name="CSV_COLUMN_HIGHLIGHT_ATTRIBUTE_9">
+      <value>
+        <option name="FOREGROUND" value="28c796" />
+      </value>
+    </option>
+    <option name="DOC_CODE_BLOCK">
+      <value>
+        <option name="FOREGROUND" value="C2C3C7" />
+        <option name="BACKGROUND" value="1C1E20" />
+        <option name="EFFECT_COLOR" value="313236" />
+      </value>
+    </option>
+    <option name="DOC_CODE_INLINE">
+      <value>
+        <option name="FOREGROUND" value="C2C3C7" />
+        <option name="BACKGROUND" value="2C2C2E" />
+      </value>
+    </option>
+    <option name="DOC_TIPS_SHORTCUT">
+      <value>
+        <option name="FOREGROUND" value="C2C3C7" />
+        <option name="EFFECT_COLOR" value="676A6F" />
+      </value>
+    </option>
+    <option name="FOLDED_TEXT_ATTRIBUTES">
+      <value>
+        <option name="FOREGROUND" value="7D7F86" />
+        <option name="BACKGROUND" value="313236" />
+      </value>
+    </option>
+    <option name="HTML_CODE">
+      <value />
+    </option>
+    <option name="INJECTED_LANGUAGE_FRAGMENT">
+      <value>
+        <option name="BACKGROUND" value="1D3436" deuteranopia="293047" protanopia="293047" />
+      </value>
+    </option>
+    <option name="INLAY_DEFAULT">
+      <value>
+        <option name="FOREGROUND" value="7D8085" />
+        <option name="BACKGROUND" value="313236" />
+      </value>
+    </option>
+    <option name="INLINE_PARAMETER_HINT">
+      <value>
+        <option name="FOREGROUND" value="7C8089" />
+        <option name="BACKGROUND" value="313236" />
+      </value>
+    </option>
+    <option name="INLINE_PARAMETER_HINT_CURRENT">
+      <value>
+        <option name="FOREGROUND" value="77A1F1" />
+        <option name="BACKGROUND" value="294A8B" />
+      </value>
+    </option>
+    <option name="INLINE_PARAMETER_HINT_HIGHLIGHTED">
+      <value>
+        <option name="FOREGROUND" value="BDBFC8" />
+        <option name="BACKGROUND" value="3B3D40" />
+      </value>
+    </option>
+    <option name="KOTLIN_FUNCTION_LITERAL_BRACES_AND_ARROW">
+      <value>
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="KOTLIN_LABEL">
+      <value />
+    </option>
+    <option name="LIVE_TEMPLATE_INACTIVE_SEGMENT">
+      <value>
+        <option name="EFFECT_COLOR" value="93969C" />
+      </value>
+    </option>
+    <option name="MARKDOWN_BLOCK_QUOTE">
+      <value>
+        <option name="BACKGROUND" value="212324" />
+      </value>
+    </option>
+    <option name="MARKDOWN_CODE_BLOCK">
+      <value>
+        <option name="FOREGROUND" value="B0B2B6" />
+        <option name="BACKGROUND" value="212324" />
+        <option name="FONT_TYPE" value="0" />
+      </value>
+    </option>
+    <option name="MARKDOWN_CODE_FENCE">
+      <value>
+        <option name="FOREGROUND" value="B0B2B6" />
+        <option name="BACKGROUND" value="212324" />
+        <option name="FONT_TYPE" value="0" />
+      </value>
+    </option>
+    <option name="MARKDOWN_CODE_SPAN">
+      <value>
+        <option name="FOREGROUND" value="B0B2B6" />
+        <option name="BACKGROUND" value="212324" />
+        <option name="FONT_TYPE" value="0" />
+      </value>
+    </option>
+    <option name="MATCHED_BRACE_ATTRIBUTES">
+      <value>
+        <option name="BACKGROUND" value="3b514d" />
+        <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="QUTE_BACKGROUND">
+      <value>
+        <option name="BACKGROUND" value="1D1F1F" />
+      </value>
+    </option>
+    <option name="ReSharper.CSHARP_LATE_BOUND_IDENTIFIER">
+      <value>
+        <option name="FOREGROUND" value="5481cc" />
+        <option name="FONT_TYPE" value="3" />
+      </value>
+    </option>
+    <option name="TEXT">
+      <value>
+        <option name="FOREGROUND" value="d0d0d0" />
+        <option name="BACKGROUND" value="90909" />
+      </value>
+    </option>
+  </attributes>
+</scheme>
