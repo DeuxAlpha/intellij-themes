@@ -2,10 +2,11 @@
 
 Each theme is JetBrains' Islands Dark with its greys moved onto the scheme's
 own editor background and its blue accent swapped for the scheme's accent, so
-the tool windows, tabs and popups match the editor. The .icls is bundled as
-the theme's editor scheme.
+the tool windows, tabs and popups match the editor. The theme switches to its
+editor scheme when picked.
 
 Usage: python tools/build_ui_themes.py <path to any installed 2025.3+ IDE>
+(tools/install.py builds and installs in one step.)
 Output: dist/<IDE> Night UI.jar, to drop into the IDE's plugins folder.
 """
 import glob
@@ -43,6 +44,11 @@ def editor_background(icls):
     return tuple(int(value.zfill(6)[i:i + 2], 16) for i in (0, 2, 4))
 
 
+def scheme_parent(icls):
+    head = open(icls, encoding="utf-8").read(500)
+    return re.search(r'parent_scheme="([^"]+)"', head).group(1)
+
+
 def hexrgb(rgb):
     return "#" + "".join(f"{max(0, min(255, round(c))):02X}" for c in rgb)
 
@@ -51,8 +57,16 @@ def grey(base, step, tint):
     return hexrgb(b + step + step * t for b, t in zip(base, tint))
 
 
+def ide_lib(ide_dir):
+    """The IDE's lib folder: <install>/lib on Windows and Linux, <app>/Contents/lib on macOS."""
+    for lib in (os.path.join(ide_dir, "Contents", "lib"), os.path.join(ide_dir, "lib")):
+        if os.path.isdir(lib):
+            return lib
+    sys.exit(f"No lib folder under {ide_dir}")
+
+
 def load_islands(ide_dir):
-    for jar in glob.glob(os.path.join(ide_dir, "lib", "*.jar")):
+    for jar in glob.glob(os.path.join(ide_lib(ide_dir), "*.jar")):
         with zipfile.ZipFile(jar) as z:
             if "themes/islands/ManyIslandsDark.theme.json" in z.namelist():
                 return json.loads(z.read("themes/islands/ManyIslandsDark.theme.json"))
@@ -73,7 +87,11 @@ def build(islands, ide, slug, tint, accent):
     theme = json.loads(json.dumps(islands))
     theme["name"] = f"{ide} Night"
     theme["author"] = "IntelliJ Themes"
-    theme["editorScheme"] = f"/{ide} Night.xml"
+    # A scheme built on Darcula ships inside the plugin. Rider Night is built on
+    # Rider Dark, which is not loaded yet when plugin schemes are, so the theme
+    # names it instead and the scheme is imported into the IDE's colors folder.
+    bundle = scheme_parent(icls) == "Darcula"
+    theme["editorScheme"] = f"/{ide} Night.xml" if bundle else f"{ide} Night"
 
     colors = theme["colors"]
     greys = {name: grey(base, step, tint) for name, step in GREY_STEPS.items()}
@@ -104,16 +122,21 @@ def build(islands, ide, slug, tint, accent):
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("META-INF/plugin.xml", plugin_xml)
         z.writestr(f"{ide}Night.theme.json", json.dumps(theme, indent=2))
-        z.write(icls, f"{ide} Night.xml")
-    print(f"{out}  editor {hexrgb(base)}  frame {greys['gray-30']}  accent {accent}")
+        if bundle:
+            z.write(icls, f"{ide} Night.xml")
+    print(f"{os.path.basename(out)}  editor {hexrgb(base)}  frame {greys['gray-30']}  accent {accent}")
+    return out
+
+
+def build_all(ide_dir):
+    islands = load_islands(ide_dir)
+    return {ide: build(islands, ide, slug, tint, accent) for ide, slug, tint, accent in THEMES}
 
 
 def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
-    islands = load_islands(sys.argv[1])
-    for ide, slug, tint, accent in THEMES:
-        build(islands, ide, slug, tint, accent)
+    build_all(sys.argv[1])
 
 
 if __name__ == "__main__":

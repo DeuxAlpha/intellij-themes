@@ -29,14 +29,17 @@ scheme they are based on.
    list, **Import Scheme...**, and pick the `.icls` file.
 2. Select the imported scheme and **Apply**.
 
-For the matching UI theme, build the plugins once from any installed 2025.3+
-IDE, then install the one for your IDE:
+To install the schemes and their UI themes into every CLion, DataGrip,
+PyCharm, Rider and WebStorm on the machine at once (Windows or macOS):
 
 ```
-python tools/build_ui_themes.py "%LOCALAPPDATA%\Programs\PyCharm"
+python3 tools/install.py
 ```
 
-1. **Settings | Plugins**, the gear menu, **Install Plugin from Disk...**, and
-   pick `dist/<IDE> Night UI.jar`.
-2. Restart, then pick **<IDE> Night** under **Settings | Appearance & Behavior
-   | Appearance | Theme**. The theme switches the editor scheme with it.
+Quit the IDEs first on Windows, where a running IDE keeps its theme file
+locked. Then start each IDE and pick **<IDE> Night** under **Settings |
+Appearance & Behavior | Appearance | Theme**; the theme switches the editor
+scheme with it.
+
+With Settings Sync on, install on every machine that syncs: an IDE that lacks
+the theme plugin syncs it back to disabled on the others.
