@@ -37,7 +37,7 @@ python3 tools/install.py
 ```
 
 Quit the IDEs first on Windows, where a running IDE keeps its theme file
-locked. Then start each IDE and pick **<IDE> Night** under **Settings |
+locked. Then start each IDE and pick **<IDE> Night UI** under **Settings |
 Appearance & Behavior | Appearance | Theme**; the theme switches the editor
 scheme with it.
 

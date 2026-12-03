@@ -85,7 +85,7 @@ def build(islands, ide, slug, tint, accent):
     icls = os.path.join(ROOT, f"{ide} Night.icls")
     base = editor_background(icls)
     theme = json.loads(json.dumps(islands))
-    theme["name"] = f"{ide} Night"
+    theme["name"] = f"{ide} Night UI"
     theme["author"] = "IntelliJ Themes"
     # A scheme built on Darcula ships inside the plugin. Rider Night is built on
     # Rider Dark, which is not loaded yet when plugin schemes are, so the theme

@@ -3,7 +3,7 @@
 Works on Windows and macOS. For each installed IDE that has a Night scheme
 (CLion, DataGrip, PyCharm, Rider, WebStorm), it copies the scheme into the
 IDE's colors folder and its UI theme plugin into the plugins folder. The IDE
-picks them up on its next start; then choose the "<IDE> Night" theme under
+picks them up on its next start; then choose the "<IDE> Night UI" theme under
 Settings | Appearance & Behavior | Appearance.
 
 Usage: python3 tools/install.py
@@ -74,7 +74,7 @@ def main():
     if busy:
         print(f"Could not replace the theme in {', '.join(busy)} while it runs: "
               "quit it and run this again.")
-    print("Restart each IDE, then pick its Night theme under "
+    print("Restart each IDE, then pick its '<IDE> Night UI' theme under "
           "Settings | Appearance & Behavior | Appearance.")
 
 
