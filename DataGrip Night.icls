@@ -130,7 +130,7 @@
     </option>
     <option name="ANNOTATION_NAME_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
       </value>
     </option>
     <option name="Abstract class name">
@@ -140,7 +140,7 @@
     </option>
     <option name="Annotation">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
       </value>
     </option>
     <option name="Anotation attribute name">
@@ -165,7 +165,7 @@
     </option>
     <option name="BNF_KEYWORD">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
       </value>
     </option>
     <option name="BNF_NUMBER">
@@ -283,7 +283,7 @@
     </option>
     <option name="CONSOLE_MAGENTA_OUTPUT">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
       </value>
     </option>
     <option name="CONSOLE_NORMAL_OUTPUT">
@@ -343,7 +343,7 @@
     </option>
     <option name="CSS.HASH">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
       </value>
     </option>
     <option name="CSS.IDENT">
@@ -369,7 +369,7 @@
     </option>
     <option name="CSS.PSEUDO">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -394,7 +394,7 @@
     </option>
     <option name="CUSTOM_KEYWORD1_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -483,7 +483,7 @@
     </option>
     <option name="DEFAULT_DOC_COMMENT_TAG">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="3" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
@@ -548,7 +548,7 @@
     </option>
     <option name="DEFAULT_KEYWORD">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -712,7 +712,7 @@
     </option>
     <option name="ENUM_CONST">
       <value>
-        <option name="FOREGROUND" value="9373a5" />
+        <option name="FOREGROUND" value="a857d1" />
       </value>
     </option>
     <option name="ERRORS_ATTRIBUTES">
@@ -734,7 +734,7 @@
     </option>
     <option name="FOLLOWED_HYPERLINK_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="EFFECT_COLOR" value="676767" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
@@ -770,7 +770,7 @@
     </option>
     <option name="GO_BUILTIN_VARIABLE">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
       </value>
     </option>
     <option name="GO_EXPORTED_FUNCTION">
@@ -791,7 +791,7 @@
     </option>
     <option name="GO_KEYWORD">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -850,7 +850,7 @@
     </option>
     <option name="HAML_ID">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -881,7 +881,7 @@
     </option>
     <option name="HOCON_BOOLEAN">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -909,7 +909,7 @@
     </option>
     <option name="HOCON_INCLUDE">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -936,7 +936,7 @@
     </option>
     <option name="HOCON_NULL">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -1061,7 +1061,7 @@
     </option>
     <option name="IGNORE.SYNTAX">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="1" />
       </value>
     </option>
@@ -1118,7 +1118,7 @@
     </option>
     <option name="IVAR">
       <value>
-        <option name="FOREGROUND" value="9373a5" />
+        <option name="FOREGROUND" value="a857d1" />
       </value>
     </option>
     <option name="Implicit conversion">
@@ -1225,7 +1225,7 @@
     </option>
     <option name="JSON.PROPERTY_KEY">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
       </value>
     </option>
     <option name="JUPYTER_SELECTED_CELL">
@@ -1235,7 +1235,7 @@
     </option>
     <option name="KOTLIN_ANNOTATION">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
       </value>
     </option>
     <option name="KOTLIN_BACKING_FIELD_VARIABLE">
@@ -1348,7 +1348,7 @@
     </option>
     <option name="LOG_DEBUG_OUTPUT">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
       </value>
     </option>
     <option name="LOG_ERROR_OUTPUT">
@@ -1484,7 +1484,7 @@
     </option>
     <option name="MARKDOWN_CODE_BLOCK">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
       </value>
     </option>
     <option name="MARKDOWN_CODE_FENCE">
@@ -1492,13 +1492,13 @@
     </option>
     <option name="MARKDOWN_CODE_SPAN">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
     <option name="MARKDOWN_CODE_SPAN_MARKER">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -1599,7 +1599,7 @@
     </option>
     <option name="MARKDOWN_LINK_TITLE">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
       </value>
     </option>
     <option name="MARKDOWN_LIST_MARKER">
@@ -1785,7 +1785,7 @@
     </option>
     <option name="PHP_HEREDOC_ID">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
       </value>
     </option>
     <option name="PHP_INSTANCE_FIELD">
@@ -1806,7 +1806,7 @@
     </option>
     <option name="PHP_KEYWORD">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -1869,7 +1869,7 @@
     </option>
     <option name="PY.KEYWORD">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="2" />
       </value>
     </option>
@@ -1938,7 +1938,7 @@
     </option>
     <option name="RDOC_KEYWORD">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
       </value>
     </option>
     <option name="RDOC_URL">
@@ -2075,7 +2075,7 @@
     </option>
     <option name="RUBY_HEREDOC_ID">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="1" />
       </value>
     </option>
@@ -2187,7 +2187,7 @@
     </option>
     <option name="ReSharper.ASP_NET_MVC_AREA">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="EFFECT_TYPE" value="1" />
       </value>
     </option>
@@ -2266,7 +2266,7 @@
     </option>
     <option name="ReSharper.CPP_PREPROCESSOR_MACRO_IDENTIFIER">
       <value>
-        <option name="FOREGROUND" value="c792ea" />
+        <option name="FOREGROUND" value="af62de" />
         <option name="FONT_TYPE" value="1" />
       </value>
     </option>
@@ -2493,7 +2493,7 @@
     </option>
     <option name="TEMPLATE_VARIABLE_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="bd92ea" />
+        <option name="FOREGROUND" value="a764e3" />
       </value>
     </option>
     <option name="TEXT">
@@ -2662,6 +2662,39 @@
       <value>
         <option name="FOREGROUND" value="a7dbd8" />
         <option name="FONT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="BLOCK_TERMINAL_GENERATE_COMMAND_PROMPT_TEXT">
+      <value>
+        <option name="FOREGROUND" value="A164E4"/>
+      </value>
+    </option>
+    <option name="INLINE_PROMPT">
+      <value>
+        <option name="FOREGROUND" value="A164E4"/>
+      </value>
+    </option>
+    <option name="INLINE_PROMPT_PROGRESS_LIGHT">
+      <value>
+        <option name="FOREGROUND" value="AB6DEE"/>
+      </value>
+    </option>
+    <option name="MERMAID_FRONTMATTER_DELIMITER">
+      <value>
+        <option name="FOREGROUND" value="AC59D3"/>
+      </value>
+    </option>
+    <option name="SQL_OUTER_QUERY_COLUMN">
+      <value>
+        <option name="FOREGROUND" value="ac59d3" deuteranopia="828eba" protanopia="828eba"/>
+        <option name="EFFECT_COLOR" value="9876aa" deuteranopia="828eba" protanopia="828eba" />
+        <option name="EFFECT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="Static method access">
+      <value>
+        <option name="FOREGROUND" value="ac59d3" deuteranopia="828eba" protanopia="828eba"/>
+        <option name="FONT_TYPE" value="2" />
       </value>
     </option>
   </attributes>

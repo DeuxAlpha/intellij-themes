@@ -214,5 +214,89 @@
         <option name="EFFECT_TYPE" value="5" />
       </value>
     </option>
+    <option name="BLOCK_TERMINAL_GENERATE_COMMAND_PROMPT_TEXT">
+      <value>
+        <option name="FOREGROUND" value="A164E4"/>
+      </value>
+    </option>
+    <option name="CONSOLE_MAGENTA_OUTPUT">
+      <value>
+        <option name="FOREGROUND" value="B45FD8" />
+        <option name="BACKGROUND" value="5C4069" />
+      </value>
+    </option>
+    <option name="CUSTOM_KEYWORD2_ATTRIBUTES">
+      <value>
+        <option name="FOREGROUND" value="ae4cbe" deuteranopia="66a6ff" protanopia="66a6ff"/>
+      </value>
+    </option>
+    <option name="DEFAULT_CONSTANT">
+      <value>
+        <option name="FOREGROUND" value="a956d0" deuteranopia="828eba" protanopia="828eba"/>
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="DEFAULT_INSTANCE_FIELD">
+      <value>
+        <option name="FOREGROUND" value="a956d0" deuteranopia="828eba" protanopia="828eba"/>
+      </value>
+    </option>
+    <option name="DEFAULT_STATIC_FIELD">
+      <value>
+        <option name="FOREGROUND" value="a956d0" deuteranopia="828eba" protanopia="828eba"/>
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="IMPLICIT_ANONYMOUS_CLASS_PARAMETER_ATTRIBUTES">
+      <value>
+        <option name="FOREGROUND" value="b15bd3" deuteranopia="828eba" protanopia="828eba"/>
+        <option name="EFFECT_COLOR" value="b389c5" deuteranopia="828eba" protanopia="828eba"/>
+        <option name="EFFECT_TYPE" value="1" />
+      </value>
+    </option>
+    <option name="INLINE_PROMPT">
+      <value>
+        <option name="FOREGROUND" value="A164E4"/>
+      </value>
+    </option>
+    <option name="INLINE_PROMPT_PROGRESS_LIGHT">
+      <value>
+        <option name="FOREGROUND" value="AB6DEE"/>
+      </value>
+    </option>
+    <option name="JADE_JS_BLOCK">
+      <value>
+        <option name="FOREGROUND" value="9d58d5" />
+      </value>
+    </option>
+    <option name="JS.GLOBAL_VARIABLE">
+      <value>
+        <option name="FOREGROUND" value="a956d0" />
+        <option name="FONT_TYPE" value="3" />
+      </value>
+    </option>
+    <option name="MERMAID_FRONTMATTER_DELIMITER">
+      <value>
+        <option name="FOREGROUND" value="A956D0"/>
+      </value>
+    </option>
+    <option name="SQL_OUTER_QUERY_COLUMN">
+      <value>
+        <option name="FOREGROUND" value="a956d0" deuteranopia="828eba" protanopia="828eba"/>
+        <option name="EFFECT_COLOR" value="9876aa" deuteranopia="828eba" protanopia="828eba" />
+        <option name="EFFECT_TYPE" value="1"/>
+      </value>
+    </option>
+    <option name="Static method access">
+      <value>
+        <option name="FOREGROUND" value="a956d0" deuteranopia="828eba" protanopia="828eba"/>
+        <option name="FONT_TYPE" value="2" />
+      </value>
+    </option>
+    <option name="TEMPLATE_VARIABLE_ATTRIBUTES">
+      <value>
+        <option name="FOREGROUND" value="b15bd3" deuteranopia="828eba" protanopia="828eba"/>
+      </value>
+    </option>
   </attributes>
 </scheme>

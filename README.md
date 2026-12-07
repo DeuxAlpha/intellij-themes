@@ -19,9 +19,20 @@ onto the scheme's background and its accent set per IDE (PyCharm orange,
 Rider purple, WebStorm teal, CLion and DataGrip blue). The theme is a small
 plugin that carries its scheme with it.
 
-Rider Night and WebStorm Night set the editor background and surrounding
-colours (gutter, hints, guides, popups) and take their code colours from the
-scheme they are based on.
+The purples are a deep, saturated violet in place of the pastel purples of
+the schemes they are based on; the other code colours are those schemes' own.
+`tools/deepen_colors.py` makes the purples so: it takes each scheme as it was
+before, darkens and saturates every purple text colour, and writes into the
+scheme the purples it would otherwise inherit (from Rider Dark for Rider
+Night, from Darcula for the others). Run it with a strength to have them
+deeper or lighter, then install again:
+
+```
+python3 tools/deepen_colors.py 0.7
+```
+
+The default is 1, and 0 gives the original purples back. It reads the
+inherited colours from an installed IDE, and Rider Night needs Rider itself.
 
 ## Install
 
