@@ -87,9 +87,9 @@ def build(islands, ide, slug, tint, accent):
     theme = json.loads(json.dumps(islands))
     theme["name"] = f"{ide} Night UI"
     theme["author"] = "IntelliJ Themes"
-    # A scheme built on Darcula ships inside the plugin. Rider Night is built on
-    # Rider Dark, which is not loaded yet when plugin schemes are, so the theme
-    # names it instead and the scheme is imported into the IDE's colors folder.
+    # A scheme built on Darcula ships inside the plugin. One built on a scheme of
+    # a bundled plugin (Rider Dark) cannot: that scheme is not loaded yet when
+    # plugin schemes are, so the theme names it and the scheme is imported instead.
     bundle = scheme_parent(icls) == "Darcula"
     theme["editorScheme"] = f"/{ide} Night.xml" if bundle else f"{ide} Night"
 

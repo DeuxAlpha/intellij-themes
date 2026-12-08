@@ -7,7 +7,7 @@ Dark editor colour schemes for JetBrains IDEs, one per IDE.
 | [CLion Night](CLion%20Night.icls) | CLion | Darcula |
 | [DataGrip Night](DataGrip%20Night.icls) | DataGrip | Darcula |
 | [PyCharm Night](PyCharm%20Night.icls) | PyCharm | Darcula |
-| [Rider Night](Rider%20Night.icls) | Rider | Rider Dark (bundled with Rider only) |
+| [Rider Night](Rider%20Night.icls) | Rider | Darcula, with Rider Dark's colours written into it |
 | [WebStorm Night](WebStorm%20Night.icls) | WebStorm | Darcula |
 
 The schemes set colours only, so the editor font and line spacing come from
@@ -23,9 +23,10 @@ The purples are a deep, saturated violet in place of the pastel purples of
 the schemes they are based on; the other code colours are those schemes' own.
 `tools/deepen_colors.py` makes the purples so: it takes each scheme as it was
 before, darkens and saturates every purple text colour, and writes into the
-scheme the purples it would otherwise inherit (from Rider Dark for Rider
-Night, from Darcula for the others). Run it with a strength to have them
-deeper or lighter, then install again:
+scheme the purples it would otherwise inherit. Rider Night also gets every
+other colour of Rider Dark written into it, because Rider stops applying
+Rider Dark's colours to a scheme that overrides some of them. Run it with a
+strength to have the purples deeper or lighter, then install again:
 
 ```
 python3 tools/deepen_colors.py 0.7
